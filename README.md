@@ -1,5 +1,7 @@
 # SunBridge Asset Atrium Manager — Platform Documentation
 
+> **Disclaimer: Asset Atrium Manager is not a real product.** This is a portfolio sample that shows platform documentation work. There is no Asset Atrium service, and SunBridge and FGS are made-up names. The architecture, configuration and data shown are examples only. Other companies’ products are named only as examples of common technology, and no company has endorsed this sample.
+
 Enterprise HTML documentation for the SunBridge Asset Atrium Manager (FGS Asset Atrium) investment management platform. Topics include system architecture, batch processing (NAV calculation), high availability, multi-time zone fund processing, failover design, and release governance.
 
 ## Overview
